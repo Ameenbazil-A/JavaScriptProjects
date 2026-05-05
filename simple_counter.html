@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>SIMPLE COUNTER</h1>
+    <h1 id="count">0</h1>
+    <div>
+        <button onclick="inc()">INCREMENT</button>
+        <button onclick="dec()">DECREMENT</button>
+    </div>
+    <div>
+        <P>CLICKS ON INCREMENT: <span id="inc">0</span></P>
+        <P>CLICKS ON DECREMENT: <span id="dec">0</span></P>
+    </div>
+
+    <script>
+        let c=0,ci=0,cd=0;
+        const count=document.getElementById("count");
+        const incCount=document.getElementById("inc");
+        const decCount=document.getElementById("dec");
+        function inc(){
+            c++;
+            ci++;
+            count.textContent=c;
+            incCount.textContent=ci;
+
+        }
+        function dec(){
+            c--;
+            cd++;
+            count.textContent=c;
+            decCount.textContent=cd;
+
+        }
+
+
+    </script>
+    
+</body>
+</html>
